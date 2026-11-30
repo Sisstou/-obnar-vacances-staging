@@ -32,3 +32,5 @@ jobs:
           node -e "JSON.parse(require('node:fs').readFileSync('locales/fr.json', 'utf8'))"
       - name: Run localization tests
         run: node --test tests/localization-dictionaries.test.cjs tests/localization-runtime.test.cjs
+      - name: Run localization source coverage tests
+        run: node --test tests/localization-source-coverage.test.cjs
